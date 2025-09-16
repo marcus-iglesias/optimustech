@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+:root {
+    font-size: 16px;
+ /*Cores*/
+    --cor-texto-branco: #FFFFFF;
+    --cor-texto-cinza: #667085;
+    --cor-texto-cinza-claro: #98a2b3;
+    --cor-texto-cinza-escuro: #101828;
+    --cor-botao-vinho: #8E2424;
+    --cor-botao-vinho-claro:#8e242480;
+    --cor-borda-cinza-claro: #e5eaf1;
+
+    /* Tipografia*/
+    --fonte-size-xxl: 3.75rem;
+    --fonte-size-xl: 3rem;
+    --fonte-size-l: 2.25rem;
+    --fonte-size-m: 1.25rem;
+    --fonte-size-s: 1.125rem;
+    --fonte-size-b: 1rem;
+}
+
+body {
+    background-color: #ffffff;
+    width: 100%;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px;
+}
+
+.cabecalho__imagem {
+    height: 32px;
+    margin-left: 112px;
+}
+
+.cabecalho__menu {
+     display: flex;
+     gap:36px;
+}
+
+.cabecalho__menu-item {
+    color: var(--cor-texto-cinza);
+    font-weight: 500;
+    font-size: var(--fonte-size-b);
+}
+.cabecalho__botao {
+    display: flex;
+    gap: 32px;
+    margin-right: 112px;
+}
+
+.cabecalho__botao-entrar {
+    color: var(--cor-texto-cinza);
+    font-weight:500;
+    font-size: var(--fonte-size-b);
+    margin-top: 10px;
+}
+
+.cabecalho__botao-cadastro {
+    color: var(--cor-texto-branco);
+    font-weight: 500;
+    font-size: var(--fonte-size-b);
+    background-color: var(--cor-botao-vinho);
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.conteudo {
+    margin-top: 80px;
+}
+
+.conteudo__sobre-nos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.conteudo__sobre-nos-subtitulo{
+    color: var(--cor-botao-vinho);
+    font-weight: 600;
+    font-size: var(--fonte-size-b);
+}
+
+.conteudo__sobre-nos-titulo {
+    color: var(--cor-texto-cinza-escuro);
+    font-weight: 600;
+    font-size: var(--fonte-size-xl);
+    margin-bottom: 24px;
+}
+
+.conteudo__sobre-nos-texto-1{
+    color: var(--cor-texto-cinza);
+    font-weight: 400;
+    font-size: var(--fonte-size-m);
+    margin-bottom: -16px;
+}
+
+.conteudo__sobre-nos-texto-2{
+    color: var(--cor-texto-cinza);
+    font-weight: 400;
+    font-size: var(--fonte-size-m);
+    margin-bottom: 107px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    padding: 56px;
+    width: 75%;
+    margin: 0 15%;
+    gap: 32px;
+}
+
+.info__dados {
+    width: 20%;
+}
+
+.info__dados-titulo {
+  color: var(--cor-botao-vinho);
+  font-weight: 600;
+  font-size: var(--fonte-size-xxl);
+}
+
+.info__dados-subtitulo {
+   color: var(--cor-texto-cinza-escuro);
+   font-weight: 500;
+   font-size:var(--fonte-size-s);
+   padding: 12px 0 8px 0;
+}
+
+.info__dados-texto {
+   color: var(--cor-texto-cinza);
+   font-weight: 400;
+   font-size: var(--fonte-size-b);
+}
+
+.vagas {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 96px;
+}
+
+.vagas__abertas {
+    color: var(--cor-botao-vinho);
+    font-size: var(--fonte-size-b);
+    font-weight: 500;
+    border-radius: 16px;
+    padding: 4px 12px ;
+}
+
+.vagas__abertas-titulo {
+    color: var(--cor-texto-cinza-escuro);
+    font-size: var(--fonte-size-m);
+    font-weight: 600;
+    margin: 19px 0;
+}
+
+.vagas__abertas-texto {
+    color: var(--cor-texto-cinza);
+    font-size: var(--fonte-size-s);
+    font-weight: 400;
+}
+
+.vagas__imagem {
+    padding: 4rem 0 0.1rem 0 ;
+}
+
+.setor {
+    display: flex;
+    flex-direction: column;
+    font-size: var(--fonte-size-m);
+    font-weight: 500;
+    gap: 40px;
+    padding:0 24% 2%;
+}
+
+.setor__vagas-titulo {
+    color: var(--cor-texto-cinza-escuro);
+    font-size: var(--fonte-size-l);
+    font-weight: 500;
+}
+
+.setor__vagas-cargo {
+    display: flex;
+    flex-direction: column;
+    padding: 0 2%;
+    gap: 32px;
+    border: 0.2px solid var(--cor-borda-cinza-claro);
+    border-radius: 15px;
+    padding: 24px;
+}
+
+.setor__vagas-cargo_titulo {
+    color: var(--cor-texto-cinza-escuro);
+    font-size:var(--fonte-size-b);
+    font-weight: 500;
+}
+
+.setor__vagas-cargo-texto {
+    color: var(--cor-texto-cinza);
+    font-size: var(--fonte-size-b);
+    font-weight: 500;
+}
+
+.colaborador {
+   background-color: rgba(195, 25, 25, 0.03);
+   padding: 50px;
+   text-align: center;
+   margin: auto;
+   border-radius: 16px;
+   width:70%;
+}
+
+.colaborador__descricao {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 12px;
+}
+
+.colaborador__titulo {
+    color: var(--cor-botao-vinho);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.colaborador__texto {
+    color: var();
+    font-size: var(--fonte-size-l);
+    font-weight: 500;
+}
+
+.colaborador__avatar {
+    align-items: center;
+    gap: 1em;
+}
+
+.colaborador__texto-julia {
+    color: var(--cor-texto-cinza-escuro);
+    font-size: var(--fonte-size-b);
+    font-weight: 500;
+    margin-bottom: -20px;
+}
+
+.colaborador__texto-desenvolvedora {
+    color: var(--cor-texto-cinza);
+    font-size: 0,875rem;
+    font-weight: 400;
+}
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    background: #f9fafb;
+    margin-top: 96px;
+    padding: 4em 0;
+    text-align: center;
+}
+
+.rodape__conteudo {
+    margin-bottom: 1.5rem;
+}
+
+.rodape__conteudo-titulo {
+    color: var(--cor-texto-cinza-escuro);
+    font-size: var(--fonte-size-l);
+    font-weight: 600;
+    padding: 1em 0;
+}
+
+.rodape__conteudo-texto {
+    color: var(--cor-texto-cinza);
+    font-size: var(--fonte-size-m) ;
+    font-weight: 400;
+    padding-bottom: 2.5em;
+}
+
+.rodape__container {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2em;
+    gap: 16px;
+}
+
+.rodape__container_input {
+    font-size: var(--fonte-size-b);
+    font-weight: 400;
+    width: 15%;
+    padding: 0.5em;
+    border: 1px solid var(--cor-borda-cinza-claro);
+    border-radius: 8px;
+    
+}
+
+.rodape__container_botao{
+    background-color: var(--cor-botao-vinho);
+    padding: 0.7em 1.2em;
+    color: var(--cor-texto-branco);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.rodape__conteudo-copyright {
+    color: var(--cor-texto-cinza-claro);
+    font-size: var(--fonte-size-b);
+    font-weight: 400;
+    padding: 0.5em 0;
+    
+}
